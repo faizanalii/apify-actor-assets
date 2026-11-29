@@ -85,6 +85,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Houzz Projects Scraper | [houzz-scraper](houzz-scraper/) | [Open on Apify](https://apify.com/datascrapers/houzz-scraper) |
 | HRS Hotel Reviews Scraper | [hrs-hotel-reviews-scraper](hrs-hotel-reviews-scraper/) | [Open on Apify](https://apify.com/datascrapers/hrs-hotel-reviews-scraper) |
 | IKEA Product Scraper | [ikea-scraper](ikea-scraper/) | [Open on Apify](https://apify.com/rigelbytes/ikea-scraper) |
+| Immoweb Scraper | [immoweb-scraper](immoweb-scraper/) | [Open on Apify](https://apify.com/datascrapers/immoweb-scraper) |
 | Instacart Store Scraper | [instacart-store-scraper](instacart-store-scraper/) | [Open on Apify](https://apify.com/datascrapers/instacart-store-scraper) |
 | Instagram Email Scraper | [instagram-email-scraper](instagram-email-scraper/) | [Open on Apify](https://apify.com/datascrapers/instagram-email-scraper) |
 | Instagram Engagement Tool | [instagram-engagement-tool](instagram-engagement-tool/) | [Open on Apify](https://apify.com/datascrapers/instagram-engagement-tool) |
