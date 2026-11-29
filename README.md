@@ -127,7 +127,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Social Media Content Outlier Finder | [social-media-content-outlier](social-media-content-outlier/) | [Open on Apify](https://apify.com/datascrapers/social-media-content-outlier) |
 | Sreality.cz Real Estate Scraper | [sreality-scraper](sreality-scraper/) | [Open on Apify](https://apify.com/datascrapers/sreality-scraper) |
 | Stayz.com.au Scraper | [stayz-com-au](stayz-com-au/) | [Open on Apify](https://apify.com/rigelbytes/stayz-com-au) |
-| StreetEasy Scraper | [streeteasy-scraper](streeteasy-scraper/) | [Open on Apify](https://apify.com/rigelbytes/streeteasy-scraper) |
+| StreetEasy Scraper | [streeteasy-scraper](streeteasy-scraper/) | [Open on Apify](https://apify.com/datascrapers/streeteasy-scraper) |
 | Subito.it Scraper | [subito-scraper](subito-scraper/) | [Open on Apify](https://apify.com/datascrapers/subito-scraper) |
 | Target.com Product Scraper | [target-scraper](target-scraper/) | [Open on Apify](https://apify.com/rigelbytes/target-scraper) |
 | TheFork Scraper | [thefork-scraper](thefork-scraper/) | [Open on Apify](https://apify.com/datascrapers/thefork-scraper) |
