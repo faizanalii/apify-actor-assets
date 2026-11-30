@@ -113,6 +113,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Properstar Real Estate Scraper | [properstar-scraper](properstar-scraper/) | [Open on Apify](https://apify.com/rigelbytes/properstar-scraper) |
 | Property Finder Bahrain | [propertyfinder-bahrain](propertyfinder-bahrain/) | [Open on Apify](https://apify.com/datascrapers/propertyfinder-bahrain) |
 | Property Finder Egypt Scraper | [propertyfinder-eygpt](propertyfinder-eygpt/) | [Open on Apify](https://apify.com/datascrapers/propertyfinder-eygpt) |
+| PropertyGuru Singapore Scraper | [propertyguru-sg-scraper](propertyguru-sg-scraper/) | [Open on Apify](https://apify.com/datascrapers/propertyguru-sg-scraper) |
 | Qatar Airways Flight Scraper | [qatarairways-scraper](qatarairways-scraper/) | [Open on Apify](https://apify.com/datascrapers/qatarairways-scraper) |
 | realestate.com.au Scraper | [realestate-com-au-scraper](realestate-com-au-scraper/) | [Open on Apify](https://apify.com/datascrapers/realestate-com-au-scraper) |
 | Red Note Scraper | [rednote-scraper](rednote-scraper/) | [Open on Apify](https://apify.com/rigelbytes/rednote-scraper) |
