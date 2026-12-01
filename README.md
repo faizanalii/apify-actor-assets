@@ -118,6 +118,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | PropertyGuru Singapore Scraper | [propertyguru-sg-scraper](propertyguru-sg-scraper/) | [Open on Apify](https://apify.com/datascrapers/propertyguru-sg-scraper) |
 | Qatar Airways Flight Scraper | [qatarairways-scraper](qatarairways-scraper/) | [Open on Apify](https://apify.com/datascrapers/qatarairways-scraper) |
 | realestate.com.au Scraper | [realestate-com-au-scraper](realestate-com-au-scraper/) | [Open on Apify](https://apify.com/datascrapers/realestate-com-au-scraper) |
+| Reddit Profile Scraper | [reddit-profile-scraper](reddit-profile-scraper/) | [Open on Apify](https://apify.com/datascrapers/reddit-profile-scraper) |
 | Red Note Scraper | [rednote-scraper](rednote-scraper/) | [Open on Apify](https://apify.com/rigelbytes/rednote-scraper) |
 | Refurbed.de Product Scraper | [refurbed-de-scraper](refurbed-de-scraper/) | [Open on Apify](https://apify.com/datascrapers/refurbed-de-scraper) |
 | RE/MAX Germany Scraper | [remax-scraper](remax-scraper/) | [Open on Apify](https://apify.com/datascrapers/remax-scraper) |
