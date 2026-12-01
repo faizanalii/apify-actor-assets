@@ -111,7 +111,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Old Navy Scraper | [oldnavy-gap-scraper](oldnavy-gap-scraper/) | [Open on Apify](https://apify.com/datascrapers/oldnavy-gap-scraper) |
 | Open Construction Estimate Scraper | [openconstructionestimate-scraper](openconstructionestimate-scraper/) | [Open on Apify](https://apify.com/datascrapers/openconstructionestimate-scraper) |
 | OTTO.de Scraper | [otto-de-scraper](otto-de-scraper/) | [Open on Apify](https://apify.com/rigelbytes/otto-de-scraper) |
-| Properstar Real Estate Scraper | [properstar-scraper](properstar-scraper/) | [Open on Apify](https://apify.com/rigelbytes/properstar-scraper) |
+| Properstar Scraper | [properstar-scraper](properstar-scraper/) | [Open on Apify](https://apify.com/datascrapers/properstar-scraper) |
 | Property Finder Bahrain | [propertyfinder-bahrain](propertyfinder-bahrain/) | [Open on Apify](https://apify.com/datascrapers/propertyfinder-bahrain) |
 | Property Finder Egypt Scraper | [propertyfinder-eygpt](propertyfinder-eygpt/) | [Open on Apify](https://apify.com/datascrapers/propertyfinder-eygpt) |
 | PropertyGuru Malaysia Scraper | [propertyguru-my-scraper](propertyguru-my-scraper/) | [Open on Apify](https://apify.com/datascrapers/propertyguru-my-scraper) |
