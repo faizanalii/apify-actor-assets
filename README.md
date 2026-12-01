@@ -144,6 +144,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Timeshop24 Scraper | [timeshop24-scraper](timeshop24-scraper/) | [Open on Apify](https://apify.com/datascrapers/timeshop24-scraper) |
 | TJ Maxx Scraper | [tjmaxx-scraper](tjmaxx-scraper/) | [Open on Apify](https://apify.com/datascrapers/tjmaxx-scraper) |
 | Trulia Scraper | [trulia-scraper](trulia-scraper/) | [Open on Apify](https://apify.com/datascrapers/trulia-scraper) |
+| Trustpilot Reviews | [trustpilot-reviews](trustpilot-reviews/) | [Open on Apify](https://apify.com/datascrapers/trustpilot-reviews) |
 | Trustpilot Company Scraper | [trustpilot-scraper](trustpilot-scraper/) | [Open on Apify](https://apify.com/rigelbytes/trustpilot-scraper) |
 | TrustRadius Scraper | [trustradius-scraper](trustradius-scraper/) | [Open on Apify](https://apify.com/datascrapers/trustradius-scraper) |
 | Turkish Airlines Flight Scraper | [turkishairlines-scraper](turkishairlines-scraper/) | [Open on Apify](https://apify.com/datascrapers/turkishairlines-scraper) |
