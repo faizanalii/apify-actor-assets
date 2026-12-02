@@ -112,6 +112,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Nybolig Scraper | [nybolig-dk-scraper](nybolig-dk-scraper/) | [Open on Apify](https://apify.com/datascrapers/nybolig-dk-scraper) |
 | Old Navy Scraper | [oldnavy-gap-scraper](oldnavy-gap-scraper/) | [Open on Apify](https://apify.com/datascrapers/oldnavy-gap-scraper) |
 | Open Construction Estimate Scraper | [openconstructionestimate-scraper](openconstructionestimate-scraper/) | [Open on Apify](https://apify.com/datascrapers/openconstructionestimate-scraper) |
+| Otodom Scraper | [otodom-scraper](otodom-scraper/) | [Open on Apify](https://apify.com/datascrapers/otodom-scraper) |
 | OTTO.de Scraper | [otto-de-scraper](otto-de-scraper/) | [Open on Apify](https://apify.com/rigelbytes/otto-de-scraper) |
 | Properstar Scraper | [properstar-scraper](properstar-scraper/) | [Open on Apify](https://apify.com/datascrapers/properstar-scraper) |
 | Property Finder Bahrain | [propertyfinder-bahrain](propertyfinder-bahrain/) | [Open on Apify](https://apify.com/datascrapers/propertyfinder-bahrain) |
