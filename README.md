@@ -130,6 +130,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | RE/MAX Germany Scraper | [remax-scraper](remax-scraper/) | [Open on Apify](https://apify.com/datascrapers/remax-scraper) |
 | Remote OK Scraper | [remoteok-scraper](remoteok-scraper/) | [Open on Apify](https://apify.com/rigelbytes/remoteok-scraper) |
 | Rotten Tomatoes Reviews Scraper | [rottentomatoes-reviews-scraper](rottentomatoes-reviews-scraper/) | [Open on Apify](https://apify.com/datascrapers/rottentomatoes-reviews-scraper) |
+| RVshare Scraper | [rvshare-scraper](rvshare-scraper/) | [Open on Apify](https://apify.com/datascrapers/rvshare-scraper) |
 | Ryanair Flight Availability Scraper | [ryanair-scraper](ryanair-scraper/) | [Open on Apify](https://apify.com/rigelbytes/ryanair-scraper) |
 | Savills Property Scraper | [savills-scraper](savills-scraper/) | [Open on Apify](https://apify.com/datascrapers/savills-scraper) |
 | SEEK Australia Jobs Scraper | [seek-au-jobs-scraper](seek-au-jobs-scraper/) | [Open on Apify](https://apify.com/rigelbytes/seek-au-jobs-scraper) |
