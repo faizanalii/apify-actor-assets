@@ -94,6 +94,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Instagram Engagement Tool | [instagram-engagement-tool](instagram-engagement-tool/) | [Open on Apify](https://apify.com/datascrapers/instagram-engagement-tool) |
 | Instagram Hashtag Scraper | [instagram-hashtag-scraper](instagram-hashtag-scraper/) | [Open on Apify](https://apify.com/datascrapers/instagram-hashtag-scraper) |
 | SEC IPO Event Intelligence | [ipo-events-api](ipo-events-api/) | [Open on Apify](https://apify.com/datascrapers/ipo-events-api) |
+| JLL Property Scraper | [jll-scraper](jll-scraper/) | [Open on Apify](https://apify.com/datascrapers/jll-scraper) |
 | Kickstarter Scraper | [kickstarter-scraper](kickstarter-scraper/) | [Open on Apify](https://apify.com/rigelbytes/kickstarter-scraper) |
 | Krogsveen Scraper | [krogsveen-no-scraper](krogsveen-no-scraper/) | [Open on Apify](https://apify.com/datascrapers/krogsveen-no-scraper) |
 | LandSearch Scraper | [landsearch-scraper](landsearch-scraper/) | [Open on Apify](https://apify.com/datascrapers/landsearch-scraper) |
