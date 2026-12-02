@@ -97,6 +97,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | JLL Property Scraper | [jll-scraper](jll-scraper/) | [Open on Apify](https://apify.com/datascrapers/jll-scraper) |
 | Kickstarter Scraper | [kickstarter-scraper](kickstarter-scraper/) | [Open on Apify](https://apify.com/rigelbytes/kickstarter-scraper) |
 | Krogsveen Scraper | [krogsveen-no-scraper](krogsveen-no-scraper/) | [Open on Apify](https://apify.com/datascrapers/krogsveen-no-scraper) |
+| Land.com Agents Scraper | [landdotcom-agents](landdotcom-agents/) | [Open on Apify](https://apify.com/datascrapers/landdotcom-agents) |
 | LandSearch Scraper | [landsearch-scraper](landsearch-scraper/) | [Open on Apify](https://apify.com/datascrapers/landsearch-scraper) |
 | LandWatch Scraper | [landwatch-scraper](landwatch-scraper/) | [Open on Apify](https://apify.com/datascrapers/landwatch-scraper) |
 | LeadRocks Scraper | [leadrocks-scraper](leadrocks-scraper/) | [Open on Apify](https://apify.com/datascrapers/leadrocks-scraper) |
