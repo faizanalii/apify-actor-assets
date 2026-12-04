@@ -149,6 +149,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | TheFork Scraper | [thefork-scraper](thefork-scraper/) | [Open on Apify](https://apify.com/datascrapers/thefork-scraper) |
 | The Movie Database (TMDB) Scraper | [themoviedb-scraper](themoviedb-scraper/) | [Open on Apify](https://apify.com/rigelbytes/themoviedb-scraper) |
 | The North Face Scraper | [thenorthface-scraper](thenorthface-scraper/) | [Open on Apify](https://apify.com/datascrapers/thenorthface-scraper) |
+| Ticketmaster Event Scraper | [ticketmaster-scraper](ticketmaster-scraper/) | [Open on Apify](https://apify.com/datascrapers/ticketmaster-scraper) |
 | Tigros Scraper | [tigros-scraper](tigros-scraper/) | [Open on Apify](https://apify.com/datascrapers/tigros-scraper) |
 | Timeshop24 Scraper | [timeshop24-scraper](timeshop24-scraper/) | [Open on Apify](https://apify.com/datascrapers/timeshop24-scraper) |
 | TJ Maxx Scraper | [tjmaxx-scraper](tjmaxx-scraper/) | [Open on Apify](https://apify.com/datascrapers/tjmaxx-scraper) |
