@@ -72,6 +72,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Furnished Finder Scraper | [furnishedfinder](furnishedfinder/) | [Open on Apify](https://apify.com/datascrapers/furnishedfinder) |
 | Furnished Finder Listings and Host Contact Info | [furnishedfinder-listings-and-host-contact-info](furnishedfinder-listings-and-host-contact-info/) | [Open on Apify](https://apify.com/datascrapers/furnishedfinder-listings-and-host-contact-info) |
 | Google Ads Transparency Scraper | [google-ads-scraper](google-ads-scraper/) | [Open on Apify](https://apify.com/datascrapers/google-ads-scraper) |
+| Google Maps Scraper | [google-maps-scraper](google-maps-scraper/) | [Open on Apify](https://apify.com/datascrapers/google-maps-scraper) |
 | Google Search Scraper | [google-scraper](google-scraper/) | [Open on Apify](https://apify.com/datascrapers/google-scraper) |
 | Grand City Property | [grandcityproperty](grandcityproperty/) | [Open on Apify](https://apify.com/datascrapers/grandcityproperty) |
 | Grossmann Berger Scraper | [grossmann-berger-scraper](grossmann-berger-scraper/) | [Open on Apify](https://apify.com/datascrapers/grossmann-berger-scraper) |
