@@ -163,6 +163,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Uhrcenter Scraper | [uhrcenter-scraper](uhrcenter-scraper/) | [Open on Apify](https://apify.com/datascrapers/uhrcenter-scraper) |
 | Under Armour Scraper | [underarmour-scraper](underarmour-scraper/) | [Open on Apify](https://apify.com/datascrapers/underarmour-scraper) |
 | Upwork Jobs Scraper | [upwork-jobs-scraper](upwork-jobs-scraper/) | [Open on Apify](https://apify.com/datascrapers/upwork-jobs-scraper) |
+| Wallapop Search Scraper | [wallapop-scraper](wallapop-scraper/) | [Open on Apify](https://apify.com/datascrapers/wallapop-scraper) |
 | Walmart Scraper | [walmart-scraper](walmart-scraper/) | [Open on Apify](https://apify.com/rigelbytes/walmart-scraper) |
 | Wasalt Scraper | [wasalt-sa-scraper](wasalt-sa-scraper/) | [Open on Apify](https://apify.com/datascrapers/wasalt-sa-scraper) |
 | Wuestenrot Immobilien | [wuestenrot-immobilien](wuestenrot-immobilien/) | [Open on Apify](https://apify.com/datascrapers/wuestenrot-immobilien) |
