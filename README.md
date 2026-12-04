@@ -49,6 +49,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Crexi Scraper | [crexi-scraper](crexi-scraper/) | [Open on Apify](https://apify.com/datascrapers/crexi-scraper) |
 | Daft.ie Property Scraper | [daft-ie-scraper](daft-ie-scraper/) | [Open on Apify](https://apify.com/datascrapers/daft-ie-scraper) |
 | DAHLER Real Estate Scraper | [dahler-scraper](dahler-scraper/) | [Open on Apify](https://apify.com/datascrapers/dahler-scraper) |
+| Daraz Product Scraper | [daraz](daraz/) | [Open on Apify](https://apify.com/datascrapers/daraz) |
 | Dice.com Job Scraper | [dice-scraper](dice-scraper/) | [Open on Apify](https://apify.com/rigelbytes/dice-scraper) |
 | Disboard Scraper | [disboard-scraper](disboard-scraper/) | [Open on Apify](https://apify.com/rigelbytes/disboard-scraper) |
 | Doctify Scraper | [doctify-scraper](doctify-scraper/) | [Open on Apify](https://apify.com/datascrapers/doctify-scraper) |
