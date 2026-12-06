@@ -152,6 +152,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | The North Face Scraper | [thenorthface-scraper](thenorthface-scraper/) | [Open on Apify](https://apify.com/datascrapers/thenorthface-scraper) |
 | Ticketmaster Event Scraper | [ticketmaster-scraper](ticketmaster-scraper/) | [Open on Apify](https://apify.com/datascrapers/ticketmaster-scraper) |
 | Tigros Scraper | [tigros-scraper](tigros-scraper/) | [Open on Apify](https://apify.com/datascrapers/tigros-scraper) |
+| TikTok Hashtag Scraper | [tiktok-hashtag-scraper](tiktok-hashtag-scraper/) | [Open on Apify](https://apify.com/datascrapers/tiktok-hashtag-scraper) |
 | Timeshop24 Scraper | [timeshop24-scraper](timeshop24-scraper/) | [Open on Apify](https://apify.com/datascrapers/timeshop24-scraper) |
 | TJ Maxx Scraper | [tjmaxx-scraper](tjmaxx-scraper/) | [Open on Apify](https://apify.com/datascrapers/tjmaxx-scraper) |
 | Trulia Scraper | [trulia-scraper](trulia-scraper/) | [Open on Apify](https://apify.com/datascrapers/trulia-scraper) |
