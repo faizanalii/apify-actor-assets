@@ -113,6 +113,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Manta Scraper | [manta-scraper](manta-scraper/) | [Open on Apify](https://apify.com/datascrapers/manta-scraper) |
 | Marktplaats.nl Scraper | [marktplaats-nl-scraper](marktplaats-nl-scraper/) | [Open on Apify](https://apify.com/datascrapers/marktplaats-nl-scraper) |
 | MediaMarkt Germany Product Scraper | [mediamarkt-de-scraper](mediamarkt-de-scraper/) | [Open on Apify](https://apify.com/datascrapers/mediamarkt-de-scraper) |
+| mobile.de Car Scraper | [mobile-de-scraper](mobile-de-scraper/) | [Open on Apify](https://apify.com/datascrapers/mobile-de-scraper) |
 | Naukri Job Scraper | [naukri-scraper](naukri-scraper/) | [Open on Apify](https://apify.com/datascrapers/naukri-scraper) |
 | Nike Scraper | [nike-scraper](nike-scraper/) | [Open on Apify](https://apify.com/rigelbytes/nike-scraper) |
 | Nybolig Scraper | [nybolig-dk-scraper](nybolig-dk-scraper/) | [Open on Apify](https://apify.com/datascrapers/nybolig-dk-scraper) |
