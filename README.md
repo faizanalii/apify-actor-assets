@@ -133,6 +133,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Quora Profile Posts Scraper | [quora-posts-scraper](quora-posts-scraper/) | [Open on Apify](https://apify.com/datascrapers/quora-posts-scraper) |
 | realestate.com.au Scraper | [realestate-com-au-scraper](realestate-com-au-scraper/) | [Open on Apify](https://apify.com/datascrapers/realestate-com-au-scraper) |
 | Reddit Profile Scraper | [reddit-profile-scraper](reddit-profile-scraper/) | [Open on Apify](https://apify.com/datascrapers/reddit-profile-scraper) |
+| Redfin Scraper | [redfin-scraper](redfin-scraper/) | [Open on Apify](https://apify.com/datascrapers/redfin-scraper) |
 | Red Note Scraper | [rednote-scraper](rednote-scraper/) | [Open on Apify](https://apify.com/rigelbytes/rednote-scraper) |
 | Refurbed.de Product Scraper | [refurbed-de-scraper](refurbed-de-scraper/) | [Open on Apify](https://apify.com/datascrapers/refurbed-de-scraper) |
 | RE/MAX Germany Scraper | [remax-scraper](remax-scraper/) | [Open on Apify](https://apify.com/datascrapers/remax-scraper) |
