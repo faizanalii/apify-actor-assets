@@ -95,6 +95,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Immobiliare Italy Scraper | [immobiliare-scraper](immobiliare-scraper/) | [Open on Apify](https://apify.com/datascrapers/immobiliare-scraper) |
 | Immoweb Scraper | [immoweb-scraper](immoweb-scraper/) | [Open on Apify](https://apify.com/datascrapers/immoweb-scraper) |
 | Immowelt Property Scraper | [immowelt-property-scraper](immowelt-property-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-property-scraper) |
+| Immowelt Scraper | [immowelt-scraper](immowelt-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-scraper) |
 | Instacart Store Scraper | [instacart-store-scraper](instacart-store-scraper/) | [Open on Apify](https://apify.com/datascrapers/instacart-store-scraper) |
 | Instagram Email Scraper | [instagram-email-scraper](instagram-email-scraper/) | [Open on Apify](https://apify.com/datascrapers/instagram-email-scraper) |
 | Instagram Engagement Tool | [instagram-engagement-tool](instagram-engagement-tool/) | [Open on Apify](https://apify.com/datascrapers/instagram-engagement-tool) |
