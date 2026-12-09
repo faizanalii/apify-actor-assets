@@ -93,6 +93,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Houzz Projects Scraper | [houzz-scraper](houzz-scraper/) | [Open on Apify](https://apify.com/datascrapers/houzz-scraper) |
 | HRS Hotel Reviews Scraper | [hrs-hotel-reviews-scraper](hrs-hotel-reviews-scraper/) | [Open on Apify](https://apify.com/datascrapers/hrs-hotel-reviews-scraper) |
 | IKEA Product Scraper | [ikea-scraper](ikea-scraper/) | [Open on Apify](https://apify.com/rigelbytes/ikea-scraper) |
+| Immobiliare Italy Scraper | [immobiliare-it-scraper](immobiliare-it-scraper/) | [Open on Apify](https://apify.com/datascrapers/immobiliare-it-scraper) |
 | Immobiliare Italy Scraper | [immobiliare-scraper](immobiliare-scraper/) | [Open on Apify](https://apify.com/datascrapers/immobiliare-scraper) |
 | Immoweb Scraper | [immoweb-scraper](immoweb-scraper/) | [Open on Apify](https://apify.com/datascrapers/immoweb-scraper) |
 | Immowelt Property Scraper | [immowelt-property-scraper](immowelt-property-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-property-scraper) |
