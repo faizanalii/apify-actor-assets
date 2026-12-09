@@ -98,6 +98,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Immowelt Property Scraper | [immowelt-property-scraper](immowelt-property-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-property-scraper) |
 | Immowelt Scraper | [immowelt-scraper](immowelt-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-scraper) |
 | Instacart Store Scraper | [instacart-store-scraper](instacart-store-scraper/) | [Open on Apify](https://apify.com/datascrapers/instacart-store-scraper) |
+| Instagram Creator Stats | [instagram-creator-stats](instagram-creator-stats/) | [Open on Apify](https://apify.com/datascrapers/instagram-creator-stats) |
 | Instagram Email Scraper | [instagram-email-scraper](instagram-email-scraper/) | [Open on Apify](https://apify.com/datascrapers/instagram-email-scraper) |
 | Instagram Engagement Tool | [instagram-engagement-tool](instagram-engagement-tool/) | [Open on Apify](https://apify.com/datascrapers/instagram-engagement-tool) |
 | Instagram Hashtag Scraper | [instagram-hashtag-scraper](instagram-hashtag-scraper/) | [Open on Apify](https://apify.com/datascrapers/instagram-hashtag-scraper) |
