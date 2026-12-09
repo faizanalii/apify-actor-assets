@@ -162,6 +162,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | The North Face Scraper | [thenorthface-scraper](thenorthface-scraper/) | [Open on Apify](https://apify.com/datascrapers/thenorthface-scraper) |
 | Ticketmaster Event Scraper | [ticketmaster-scraper](ticketmaster-scraper/) | [Open on Apify](https://apify.com/datascrapers/ticketmaster-scraper) |
 | Tigros Scraper | [tigros-scraper](tigros-scraper/) | [Open on Apify](https://apify.com/datascrapers/tigros-scraper) |
+| TikTok Engagement Rate | [tiktok-engagement-rate](tiktok-engagement-rate/) | [Open on Apify](https://apify.com/datascrapers/tiktok-engagement-rate) |
 | TikTok Hashtag Scraper | [tiktok-hashtag-scraper](tiktok-hashtag-scraper/) | [Open on Apify](https://apify.com/datascrapers/tiktok-hashtag-scraper) |
 | TikTok User Search | [tiktok-user-scraper](tiktok-user-scraper/) | [Open on Apify](https://apify.com/datascrapers/tiktok-user-scraper) |
 | Timeshop24 Scraper | [timeshop24-scraper](timeshop24-scraper/) | [Open on Apify](https://apify.com/datascrapers/timeshop24-scraper) |
