@@ -186,6 +186,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | Zillow Agents Phone | [zillow-agents-phone](zillow-agents-phone/) | [Open on Apify](https://apify.com/datascrapers/zillow-agents-phone) |
 | Zillow Agents Scraper | [zillow-agents-scraper](zillow-agents-scraper/) | [Open on Apify](https://apify.com/datascrapers/zillow-agents-scraper) |
 | Zillow Agents Vault | [zillow-agents-vault](zillow-agents-vault/) | [Open on Apify](https://apify.com/datascrapers/zillow-agents-vault) |
+| Zillow Detail Scraper | [zillow-detail-scraper](zillow-detail-scraper/) | [Open on Apify](https://apify.com/datascrapers/zillow-detail-scraper) |
 | Zillow Scraper | [zillow-scraper](zillow-scraper/) | [Open on Apify](https://apify.com/datascrapers/zillow-scraper) |
 | Zocdoc Doctor Scraper | [zocdoc-scraper](zocdoc-scraper/) | [Open on Apify](https://apify.com/datascrapers/zocdoc-scraper) |
 <!-- actors-index:end -->
