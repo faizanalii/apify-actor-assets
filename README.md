@@ -95,6 +95,7 @@ If you arrived here while searching for a scraper, open the actor folder and use
 | IKEA Product Scraper | [ikea-scraper](ikea-scraper/) | [Open on Apify](https://apify.com/rigelbytes/ikea-scraper) |
 | Immobiliare Italy Scraper | [immobiliare-it-scraper](immobiliare-it-scraper/) | [Open on Apify](https://apify.com/datascrapers/immobiliare-it-scraper) |
 | Immobiliare Italy Scraper | [immobiliare-scraper](immobiliare-scraper/) | [Open on Apify](https://apify.com/datascrapers/immobiliare-scraper) |
+| ImmobilienScout24 Scraper | [immobilienscout24](immobilienscout24/) | [Open on Apify](https://apify.com/datascrapers/immobilienscout24) |
 | Immoweb Scraper | [immoweb-scraper](immoweb-scraper/) | [Open on Apify](https://apify.com/datascrapers/immoweb-scraper) |
 | Immowelt Property Scraper | [immowelt-property-scraper](immowelt-property-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-property-scraper) |
 | Immowelt Scraper | [immowelt-scraper](immowelt-scraper/) | [Open on Apify](https://apify.com/datascrapers/immowelt-scraper) |
